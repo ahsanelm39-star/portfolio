@@ -105,7 +105,7 @@ export default function CaseStudyView({ project, locale }: CaseStudyViewProps) {
         </div>
 
         {/* 02. Project Overview Snapshot (No technology fields per instructions) */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 p-6 sm:p-8 rounded-2xl border border-border/60 bg-surface/50 text-xs">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-6 p-6 sm:p-8 rounded-2xl border border-border/60 bg-surface/50 text-xs">
           <div className="space-y-1">
             <span className="font-mono text-muted uppercase tracking-wider block text-[10px]">
               {t.caseStudy.marketSector}
@@ -136,14 +136,14 @@ export default function CaseStudyView({ project, locale }: CaseStudyViewProps) {
             </span>
           </div>
 
-          <div className="space-y-1">
+          {/* <div className="space-y-1">
             <span className="font-mono text-muted uppercase tracking-wider block text-[10px]">
               {t.caseStudy.clientRole}
             </span>
             <span className="font-medium text-foreground text-xs leading-snug block">
               {project.role[locale]}
             </span>
-          </div>
+          </div> */}
         </div>
 
         {/* 03 & 04. Context & Challenge */}

@@ -61,7 +61,7 @@ export default function MobileNav({ isOpen, onClose, locale }: MobileNavProps) {
   return (
     <div
       id="mobile-nav-dialog"
-      className="fixed inset-0 z-50 flex flex-col bg-background/95 backdrop-blur-2xl transition-all duration-300 md:hidden animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex flex-col bg-background/95 backdrop-blur-2xl transition-all duration-300 md:hidden animate-in fade-in"
       role="dialog"
       aria-modal="true"
       aria-label={t.nav.openMenu}

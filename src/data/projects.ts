@@ -155,8 +155,8 @@ export const PROJECTS: ProjectData[] = [
       ],
     },
     observations: {
-      ar: 'سَكينة مشروع مفاهيمي مستقل نفذه أحمد لأغراض العرض ضمن محفظة أعماله، بهدف استعراض قدرته على تصميم وتطوير تجربة رقمية متكاملة لقطاع الصحة النفسية والاستشارات المتخصصة. الهوية والبيانات التعريفية والشخصيات والمؤهلات والمعلومات الطبية وبيانات التواصل والمواعيد الواردة في النموذج هي بيانات توضيحية وتجريبية. المشروع لا يمثل عيادة طبية قائمة، ولا يقدم خدمات صحية فعلية، كما أن واجهات طلب المواعيد لا تمثل نظام حجز طبي تشغيلياً.',
-      en: 'SAKINA is an independent conceptual website project developed by Ahmed for portfolio demonstration purposes. It was created to showcase the ability to design and develop a structured digital experience for the mental healthcare and specialized counseling sector. The clinic identity, illustrative practitioners, credentials, clinical information, contact details, and appointment data presented throughout the website are demonstration placeholders. This project does not represent an operational clinic or an active medical service. Its appointment interfaces are illustrative and do not constitute a production medical booking system.',
+      ar: 'سَكينة مشروع مفاهيمي مستقل نفذته لأغراض العرض ضمن محفظة أعماله، بهدف استعراض قدرته على تصميم وتطوير تجربة رقمية متكاملة لقطاع الصحة النفسية والاستشارات المتخصصة. الهوية والبيانات التعريفية والشخصيات والمؤهلات والمعلومات الطبية وبيانات التواصل والمواعيد الواردة في النموذج هي بيانات توضيحية وتجريبية. المشروع لا يمثل عيادة طبية قائمة، ولا يقدم خدمات صحية فعلية، كما أن واجهات طلب المواعيد لا تمثل نظام حجز طبي تشغيلياً.',
+      en: 'SAKINA is an independent conceptual website project, developed for portfolio demonstration purposes. It was created to showcase the ability to design and develop a structured digital experience for the mental healthcare and specialized counseling sector. The clinic identity, illustrative practitioners, credentials, clinical information, contact details, and appointment data presented throughout the website are demonstration placeholders. This project does not represent an operational clinic or an active medical service. Its appointment interfaces are illustrative and do not constitute a production medical booking system.',
     },
     outcomeNotes: {
       ar: 'يقدم المشروع نموذجاً لتوظيف التصميم الاستراتيجي وتنظيم المحتوى في تحويل مجال حساس مثل الصحة النفسية إلى تجربة رقمية أكثر وضوحاً وهدوءاً. ويبرز القدرة على بناء هيكل معلومات منظم، وتسهيل استكشاف الخدمات والمختصين، وشرح رحلة طلب الاستشارة ضمن واجهة متماسكة تراعي طبيعة الجمهور وخصوصية المجال.',
@@ -301,8 +301,8 @@ export const PROJECTS: ProjectData[] = [
       ],
     },
     observations: {
-      ar: 'هذا المشروع هو بناء مفاهيمي وتجريبي مستقل بالكامل نفذه أحمد بهدف استعراض أقصى إمكانيات التصميم البصري الرفيع والتطوير التفاعلي للقطاعات السيادية والمهنية الحساسة، ولا يمثل تعاقداً حياً مع مكتب قائم.',
-      en: 'This project is an independent conceptual and technical experimental build created by Ahmed to push the boundaries of spatial design and interactive development for elite professional firms. It is not an active commercial firm engagement.',
+      ar: 'هذا المشروع هو بناء مفاهيمي وتجريبي مستقل بالكامل نفذته بهدف استعراض أقصى إمكانيات التصميم البصري الرفيع والتطوير التفاعلي للقطاعات السيادية والمهنية الحساسة، ولا يمثل تعاقداً حياً مع مكتب قائم.',
+      en: 'This project is an independent conceptual and technical experimental, build created to push the boundaries of spatial design and interactive development for elite professional firms. It is not an active commercial firm engagement.',
     },
     outcomeNotes: {
       ar: 'يقدم المشروع دليلاً ملموساً على قدرة أحمد على إخراج مشاريع رقمية تتفوق في مقاييس الإبهار البصري والانضباط المعماري، وتبرز إمكانية تحويل القطاعات المهنية التقليدية إلى تجارب رقمية تأسر العقول.',

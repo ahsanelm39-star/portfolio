@@ -115,7 +115,7 @@ export default function WorkGrid({ locale }: WorkGridProps) {
 
                   {/* Classification & Sector Badges */}
                   <div className="flex flex-wrap items-center gap-2">
-                    <span
+                    {/* <span
                       className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-medium ${
                         isClient
                           ? 'bg-accent-dim text-accent border border-accent/20'
@@ -123,8 +123,8 @@ export default function WorkGrid({ locale }: WorkGridProps) {
                       }`}
                     >
                       {project.classification.label[locale]}
-                    </span>
-                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-surface border border-border/50 text-muted">
+                    </span> */}
+                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-accent-dim text-accent border border-accent/20">
                       {project.sector.label[locale]}
                     </span>
                   </div>

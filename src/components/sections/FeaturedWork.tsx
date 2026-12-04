@@ -56,10 +56,10 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               <div className="lg:col-span-5 space-y-6">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-accent-dim text-accent border border-accent/30 font-medium">
+                  {/* <span className="px-3 py-1 rounded-full text-xs font-mono bg-accent-dim text-accent border border-accent/30 font-medium">
                     {sakina.classification.label[locale]}
-                  </span>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-surface border border-border/60 text-muted">
+                  </span> */}
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-accent-dim text-accent border border-accent/30 font-medium">
                     {sakina.sector.label[locale]}
                   </span>
                 </div>
@@ -80,7 +80,7 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <Link
                     href={`/${locale}/work/${sakina.slug}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-foreground text-background text-xs font-semibold hover:bg-accent hover:text-accent-foreground transition-all"
+                    className="inline-flex items-center gap-2 px-3 py-2.5 rounded-full bg-foreground text-background text-xs font-semibold hover:bg-accent hover:text-accent-foreground transition-all"
                   >
                     <span>{t.work.viewCaseStudy}</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -146,10 +146,10 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
               {/* Text Info */}
               <div className="lg:col-span-5 order-1 lg:order-2 space-y-6">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-accent-dim text-accent border border-accent/30 font-medium">
+                  {/* <span className="px-3 py-1 rounded-full text-xs font-mono bg-accent-dim text-accent border border-accent/30 font-medium">
                     {mithaq.classification.label[locale]}
-                  </span>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-surface border border-border/60 text-muted">
+                  </span> */}
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-accent-dim text-accent border border-accent/30 font-medium">
                     {mithaq.sector.label[locale]}
                   </span>
                 </div>
@@ -170,7 +170,7 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <Link
                     href={`/${locale}/work/${mithaq.slug}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-foreground text-background text-xs font-semibold hover:bg-accent hover:text-accent-foreground transition-all"
+                    className="inline-flex items-center gap-2 px-3 py-2.5 rounded-full bg-foreground text-background text-xs font-semibold hover:bg-accent hover:text-accent-foreground transition-all"
                   >
                     <span>{t.work.viewCaseStudy}</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -200,10 +200,10 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
               {/* Text Info */}
               <div className="lg:col-span-5 space-y-6">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-surface border border-border/80 text-foreground/90 font-medium">
+                  {/* <span className="px-3 py-1 rounded-full text-xs font-mono bg-surface border border-border/80 text-foreground/90 font-medium">
                     {alawad.classification.label[locale]}
-                  </span>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-surface border border-border/60 text-muted">
+                  </span> */}
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-surface border border-border/80 text-foreground/90 font-medium">
                     {alawad.sector.label[locale]}
                   </span>
                 </div>
@@ -224,7 +224,7 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <Link
                     href={`/${locale}/work/${alawad.slug}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-foreground text-background text-xs font-semibold hover:bg-accent hover:text-accent-foreground transition-all"
+                    className="inline-flex items-center gap-2 px-3 py-2.5 rounded-full bg-foreground text-background text-xs font-semibold hover:bg-accent hover:text-accent-foreground transition-all"
                   >
                     <span>{t.work.viewCaseStudy}</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -266,7 +266,7 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
         )}
 
         {/* 3 & 4. Split Pair: Safeer Al Oamara & A2Z Car Wash */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {[safer, a2z].filter(Boolean).map((project) => (
             <div
               key={project.slug}
@@ -329,7 +329,7 @@ export default function FeaturedWork({ locale }: FeaturedWorkProps) {
               </div>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   );
