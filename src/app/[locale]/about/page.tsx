@@ -18,8 +18,8 @@ export async function generateMetadata({
   return {
     title: isArabic ? 'عن أحمد — مصمم ومطور مواقع' : 'About Ahmed — Website Designer & Developer',
     description: isArabic
-      ? 'تعرف على أحمد، مصمم ومطور مواقع بخبرة عملية تزيد عن سنتين و26+ موقعاً منجزاً لمختلف القطاعات التجارية والوكالات.'
-      : 'Learn more about Ahmed, independent Website Designer & Developer with 2+ years of experience and 26+ websites delivered across diverse commercial sectors.',
+      ? 'تعرف على أحمد، مصمم ومطور مواقع بخبرة عملية تزيد عن سنتين و34+ موقعاً منجزاً لمختلف القطاعات التجارية والوكالات.'
+      : 'Learn more about Ahmed, independent Website Designer & Developer with 2+ years of experience and 34+ websites delivered across diverse commercial sectors.',
   };
 }
 
@@ -77,7 +77,7 @@ export default function AboutPage({
 
             <div className="pt-4 border-t border-border/40 grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-mono">
               <div className="p-3.5 rounded-xl border border-border/60 bg-surface/50">
-                <span className="block text-accent font-bold text-lg">26+</span>
+                <span className="block text-accent font-bold text-lg">34+</span>
                 <span className="text-muted">{isArabic ? 'موقعاً منجزاً' : 'Delivered Sites'}</span>
               </div>
               <div className="p-3.5 rounded-xl border border-border/60 bg-surface/50">

@@ -38,12 +38,12 @@ He combines custom front-end development with modern visual website-building pla
 Experience and credibility
 Use the following confirmed information:
 2+ years of practical website design and development experience.
-26+ websites built for different business activities.
+34+ websites built for different business activities.
 Experience working on Arabic and English projects.
 Previous collaboration with a Gulf-based digital agency.
 Experience delivering white-label website projects for agency clients.
 Experience working with business owners, agencies, and different commercial sectors.
-Display the 26+ websites figure rather than the outdated 24+ figure found on the existing portfolio.
+Display the 34+ websites figure rather than the outdated 24+ figure found on the existing portfolio.
 Do not invent additional experience, client names, awards, certifications, revenue figures, conversion improvements, or performance statistics.
 Core specialization
 Ahmed specializes in:
@@ -355,7 +355,7 @@ If a project was implemented from an agency-approved design or wireframe, do not
 Accurately describe the actual role and contribution.
 4.5 Portfolio project discovery
 Search the existing project repository and existing portfolio for additional genuine projects.
-The confirmed professional experience is 26+ websites, but that does not mean every project needs a detailed public case study.
+The confirmed professional experience is 34+ websites, but that does not mean every project needs a detailed public case study.
 Prioritize quality and evidence over quantity.
 Do not invent the remaining projects or fabricate screenshots.
 Use a curated selection of the strongest verified projects.
@@ -494,7 +494,7 @@ Include:
 Ahmed's genuine photograph from the existing portfolio.
 Professional availability indicator only if still accurate.
 2+ years of experience.
-26+ websites built.
+34+ websites built.
 Appropriate visual credibility elements.
 Hero 3D concept
 Develop a custom 3D visual that represents the idea of digital architecture and professional website construction.
@@ -516,7 +516,7 @@ The headline and CTA must remain immediately readable.
 Section 02 — Credibility / Experience
 Create an elegant proof section.
 Present:
-26+ Websites Built
+34+ Websites Built
 2+ Years of Experience
 Arabic & English Projects
 Gulf Agency Collaboration
@@ -595,7 +595,7 @@ Use the real portrait.
 Explain:
 Professional identity.
 2+ years of experience.
-26+ websites.
+34+ websites.
 Work across multiple business sectors.
 Arabic and English project experience.
 Previous Gulf agency collaboration.

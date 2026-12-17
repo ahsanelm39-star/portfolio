@@ -144,7 +144,7 @@ export default function Hero({ locale }: HeroProps) {
                   <span className="text-xs font-mono text-muted">· {t.brand.title}</span>
                 </div>
                 <p className="text-xs text-muted/90 font-mono mt-0.5">
-                  26+ {isArabic ? 'موقعاً منجزاً' : 'Websites Built'} · 2+ {isArabic ? 'سنوات خبرة' : 'Years Experience'}
+                  34+ {isArabic ? 'موقعاً منجزاً' : 'Websites Built'} · 2+ {isArabic ? 'سنوات خبرة' : 'Years Experience'}
                 </p>
               </div>
             </div>
@@ -191,7 +191,7 @@ export default function Hero({ locale }: HeroProps) {
         {/* Horizontal Credibility Strip */}
         <div className="mt-16 pt-8 border-t border-border/40 grid grid-cols-2 md:grid-cols-3 gap-6">
           <div className="hero-stats-item space-y-1">
-            <div className="text-xl sm:text-2xl font-bold font-mono text-foreground">26+</div>
+            <div className="text-xl sm:text-2xl font-bold font-mono text-foreground">34+</div>
             <div className="text-xs font-semibold text-foreground/90">{t.hero.stats.projects}</div>
             <div className="text-[11px] font-mono text-muted">{t.hero.stats.projectsSub}</div>
           </div>
